@@ -1,0 +1,52 @@
+// src/data/contact.js
+import {
+	FaEnvelope,
+	FaPhoneAlt,
+	FaWhatsapp,
+	FaMapMarkerAlt,
+	FaGithub,
+	FaLinkedinIn,
+	FaInstagram,
+	FaTwitter,
+	FaTelegramPlane,
+} from "react-icons/fa";
+
+export const contactInfo = [
+	{
+		label: "Email",
+		value: "name@example.com",
+		href: "mailto:name@example.com",
+		icon: FaEnvelope,
+		color: "#EA4335",
+	},
+	{
+		label: "Phone",
+		value: "+91 98765 43210",
+		href: "tel:+919876543210",
+		icon: FaPhoneAlt,
+		color: "#38bdf8",
+	},
+	{
+		label: "WhatsApp",
+		value: "Chat on WhatsApp",
+		// country code ke saath, + aur spaces ke bina
+		href: "https://wa.me/919876543210?text=Hi%2C%20I%20saw%20your%20portfolio",
+		icon: FaWhatsapp,
+		color: "#25D366",
+	},
+	{
+		label: "Location",
+		value: "Pune, Maharashtra",
+		href: "",
+		icon: FaMapMarkerAlt,
+		color: "#a78bfa",
+	},
+];
+
+export const socials = [
+	{ name: "GitHub", href: "https://github.com/your-username", icon: FaGithub, color: "#8b949e" },
+	{ name: "LinkedIn", href: "https://linkedin.com/in/your-username", icon: FaLinkedinIn, color: "#0A66C2" },
+	{ name: "Instagram", href: "https://instagram.com/your-username", icon: FaInstagram, color: "#E4405F" },
+	{ name: "Twitter", href: "https://twitter.com/your-username", icon: FaTwitter, color: "#1D9BF0" },
+	{ name: "Telegram", href: "https://t.me/your-username", icon: FaTelegramPlane, color: "#26A5E4" },
+];
