@@ -1,4 +1,3 @@
-// import profile_pic from "../../assets/avatar.svg";
 import profile_pic from "../../assets/prakrit.jpg";
 import btnImg from "../../assets/hire-me.png";
 import { Link } from "react-scroll";
@@ -25,22 +24,18 @@ const Intro = () => {
 					{/* I help businesses make sense of their data. From cleaning and analysis to interactive dashboards, I turn numbers into stories that drive action. */}
 					{/* Turning data into decisions with Python, SQL, and Power BI. */}
 				</p>
-				<Link to="contact" smooth duration={500} offset={-80}>
-					<button className="cursor-pointer mt-8 inline-flex min-h-13 items-center justify-center gap-3 rounded-full border border-accent-border bg-accent px-6 py-3 [font:inherit] font-bold text-accent-contrast transition-[transform,background-color,box-shadow] duration-200 hover:-translate-y-0.5 hover:bg-accent-hover hover:shadow-accent-hover active:translate-y-0 focus-visible:outline-3 focus-visible:outline-page-text focus-visible:outline-offset-4 motion-reduce:transition-none max-[30rem]:mt-6">
-						<img
-							src={btnImg}
-							alt="Hire me"
-							className="h-5 w-5 object-contain"
-						/>
-						<Link to="contact" smooth duration={500} offset={-80}>
-							Hire Me
-						</Link>
-					</button>
-
-					{/* <button className="btn">
-						<img src={btnImg} alt="Hire me" />
-						View CV
-					</button> */}
+				<Link
+					to="contact"
+					smooth
+					duration={500}
+					offset={-80}
+					className="cursor-pointer mt-8 inline-flex min-h-13 items-center justify-center gap-3 rounded-full border border-accent-border bg-accent px-6 py-3 [font:inherit] font-bold text-accent-contrast transition-[transform,background-color,box-shadow] duration-200 hover:-translate-y-0.5 hover:bg-accent-hover hover:shadow-accent-hover active:translate-y-0 focus-visible:outline-3 focus-visible:outline-page-text focus-visible:outline-offset-4 motion-reduce:transition-none max-[30rem]:mt-6">
+					<img
+						src={btnImg}
+						alt="Hire me"
+						className="h-5 w-5 object-contain"
+					/>
+					<span>Hire Me</span>
 				</Link>
 			</div>
 			<div className="relative grid aspect-square w-[min(100%,24rem)] place-items-center justify-self-end rounded-full p-[0.9rem] max-md:w-[min(70vw,22rem)] max-md:justify-self-center max-[30rem]:w-[min(68vw,18rem)]">

@@ -1,6 +1,5 @@
-// src/components/sections/Skills.jsx
 import { skills } from "../../data/skills.js";
-import { useInView } from "../../hooks/useInView";
+import { useInView } from "../../hooks/useInView.js";
 
 const Skills = () => {
 	const [gridRef, inView] = useInView();
@@ -32,20 +31,20 @@ const Skills = () => {
 					return (
 						<li
 							key={skill.name}
-							className="rounded-2xl border border-accent-border/40 bg-surface-card p-5 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-0.5 hover:border-accent-border hover:bg-surface-card-hover motion-reduce:transition-none">
+							className="rounded-2xl border border-accent-border/40 bg-surface-card p-4 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-0.5 hover:border-accent-border hover:bg-surface-card-hover motion-reduce:transition-none">
 							{" "}
 							<div className="flex items-center justify-between gap-3">
 								<div className="flex items-center gap-3.5">
 									{Icon && (
 										<span
-											className="grid h-12 w-12 shrink-0 place-items-center rounded-xl"
+											className="grid h-10 w-10 shrink-0 place-items-center rounded-xl"
 											style={{
 												backgroundColor: `${skill.color}1f`,
 											}} // ~12% tint
 										>
 											<Icon
 												aria-hidden="true"
-												className="h-8 w-8"
+												className="h-6 w-6"
 												style={{ color: skill.color }}
 											/>
 										</span>
@@ -68,18 +67,12 @@ const Skills = () => {
 									aria-label={`${skill.name} proficiency`}>
 									<div
 										className="h-full rounded-full bg-accent transition-[width] duration-700 ease-out motion-reduce:transition-none"
-										// style={{
-										// 	width: inView
-										// 		? `${skill.level}%`
-										// 		: "0%",
-										// 	transitionDelay: `${i * 60}ms`,
-										// }}
 
 										style={{
 											width: inView
 												? `${skill.level}%`
 												: "0%",
-											transitionDelay: `${i * 60}ms`,
+											transitionDelay: `${i * 100}ms`,
 											backgroundColor: skill.color,
 										}}
 									/>

@@ -1,21 +1,19 @@
-import About from "./components/About/About";
-import Intro from "./components/Intro/Intro";
-import Navbar from "./components/Navbar/Navbar";
-import Contact from "./components/sections/Contact";
-import Projects from "./components/sections/Projects";
-import Skills from "./components/sections/Skill";
+import About from "./sections/About/About";
+import Contact from "./sections/Contact/Contact";
+import Intro from "./sections/Intro/Intro";
+import Navbar from "./components/layout/Navbar";
+import Projects from "./sections/Projects/Projects";
+import Skills from "./sections/Skills/Skills";
 
 export default function App() {
 	return (
 		<div className="App min-h-screen">
 			<Navbar />
 			<Intro />
-			<Skills/>
-			<Projects/>
-			<About/>
-			<Contact/>
-			
+			<Skills />
+			<Projects />
+			<About />
+			<Contact />
 		</div>
 	);
 }
- 
