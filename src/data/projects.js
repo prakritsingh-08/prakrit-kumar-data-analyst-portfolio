@@ -1,11 +1,13 @@
 // src/data/projects.js
 
+import {sales_image} from "../assets/sales_image.jpg"
+
 export const projects = [
 	{
 		title: "Sales Performance Dashboard",
 		description:
 			"Interactive Power BI dashboard tracking revenue, region-wise growth, and top products with drill-down filters.",
-		image: "https://voiptimecloud.com/blog_img/salesperformance-dashboard.png",
+		image: sales_image,
 		tags: ["Power BI", "DAX", "Excel"],
 		live: "https://github.com/prakritsingh-08",
 		github: "https://github.com/prakritsingh-08",
