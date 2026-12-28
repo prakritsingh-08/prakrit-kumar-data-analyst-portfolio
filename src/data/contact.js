@@ -14,8 +14,8 @@ import {
 export const contactInfo = [
 	{
 		label: "Email",
-		value: "prakritsingh0000@gmail.com",
-		href: "mailto:prakritsingh0000@gmail.com",
+		value: "prakritsingh900@gmail.com",
+		href: "mailto:prakritsingh900@gmail.com",
 		icon: FaEnvelope,
 		color: "#EA4335",
 	},
