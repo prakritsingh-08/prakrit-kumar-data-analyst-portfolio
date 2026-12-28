@@ -1,13 +1,11 @@
 // src/data/projects.js
 
-import {sales_image} from "../assets/sales_image.jpg"
-
 export const projects = [
 	{
 		title: "Sales Performance Dashboard",
 		description:
 			"Interactive Power BI dashboard tracking revenue, region-wise growth, and top products with drill-down filters.",
-		image:"sales_image",
+		image: "https://images.klipfolio.com/website/w=1473,fit=contain/2cfa7772-d9f3-4573-9864-6655f4221562/public",
 		tags: ["Power BI", "DAX", "Excel"],
 		live: "https://github.com/prakritsingh-08",
 		github: "https://github.com/prakritsingh-08",
