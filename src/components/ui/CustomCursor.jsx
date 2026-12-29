@@ -1,12 +1,10 @@
 import { useEffect, useRef } from "react";
 
 const COLORS = [
-  "bg-pink-500 shadow-[0_0_8px_#ec4899]",
-  "bg-cyan-400 shadow-[0_0_8px_#22d3ee]",
-  "bg-yellow-400 shadow-[0_0_8px_#facc15]",
-  "bg-green-400 shadow-[0_0_8px_#4ade80]",
-  "bg-purple-500 shadow-[0_0_8px_#a855f7]",
-  "bg-orange-500 shadow-[0_0_8px_#f97316]",
+  "bg-ring-cyan shadow-[0_0_8px_var(--color-ring-cyan)]",
+  "bg-ring-indigo shadow-[0_0_8px_var(--color-ring-indigo)]",
+  "bg-ring-violet shadow-[0_0_8px_var(--color-ring-violet)]",
+  "bg-ring-pink shadow-[0_0_8px_var(--color-ring-pink)]",
 ];
 
 export default function CustomCursor() {
@@ -83,9 +81,9 @@ const bubble = (x, y, dirX, dirY) => {
         width="12"
         height="16"
         viewBox="0 0 22 30"
-        className="-translate-x-px -translate-y-px drop-shadow-[0_0_4px_#22d3ee]"
+        className="-translate-x-px -translate-y-px drop-shadow-[0_0_4px_var(--color-accent)]"
       >
-        <path d="M1 1 L18 20 L10 19 L5 28 Z" fill="#fff" stroke="#22d3ee" strokeWidth="2" strokeLinejoin="round" />
+        <path d="M1 1 L18 20 L10 19 L5 28 Z" fill="var(--color-page-text)" stroke="var(--color-accent)" strokeWidth="2" strokeLinejoin="round" />
       </svg>
     </div>
   );

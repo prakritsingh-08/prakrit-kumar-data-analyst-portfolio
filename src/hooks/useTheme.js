@@ -2,25 +2,13 @@
 import { useEffect, useState } from "react";
 
 export const THEMES = [
-	"dark",
-	"light",
-	"emerald",
-	"sunset",
-	"lavender",
-	"nordic",
-	"rose-quartz",
-	"cyberpunk",
-	"sandstone",
-	"deep-ocean",
-	"forest-moss",
-	"midnight-plum",
-	"paper",
+	"lavender-light",
+	"lavender-dark",
 ];
 
-// Sirf light-mode wale themes yahan. Baaki sab automatically "dark" treat honge.
-const LIGHT_THEMES = ["light", "lavender", "rose-quartz", "sandstone", "paper"];
+const LIGHT_THEMES = ["lavender-light"];
 
-const DEFAULT_THEME = "dark";
+const DEFAULT_THEME = "lavender-dark";
 
 export function useTheme() {
 	const [theme, setTheme] = useState(() => {
@@ -44,7 +32,6 @@ export function useTheme() {
 
 	const isDark = !LIGHT_THEMES.includes(theme);
 
-	// Cycle order = THEMES array order
 	const cycleTheme = () =>
 		setTheme(
 			(current) => THEMES[(THEMES.indexOf(current) + 1) % THEMES.length],
