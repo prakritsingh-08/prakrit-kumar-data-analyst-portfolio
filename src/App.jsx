@@ -4,10 +4,12 @@ import Intro from "./sections/Intro/Intro";
 import Navbar from "./components/layout/Navbar";
 import Projects from "./sections/Projects/Projects";
 import Skills from "./sections/Skills/Skills";
+import CustomCursor from "./components/ui/CustomCursor";
 
 export default function App() {
 	return (
 		<div className="App min-h-screen">
+			<CustomCursor/>
 			<Navbar />
 			<Intro />
 			<Skills />
