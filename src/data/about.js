@@ -1,5 +1,5 @@
 import aboutImage from "../assets/about-image.jpeg";
-import cvPdf from "../assets/documents/prakrit_best_resume.pdf";
+import cvPdf from "../assets/documents/resume.pdf";
 
 export const about = {
 	heading: "Turning data into decisions",

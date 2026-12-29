@@ -7,9 +7,9 @@ import {
 	FaGithub,
 	FaLinkedinIn,
 	FaInstagram,
-	FaTwitter,
 	FaTelegramPlane,
 } from "react-icons/fa";
+import { FaX } from "react-icons/fa6";
 
 export const contactInfo = [
 	{
@@ -63,14 +63,14 @@ export const socials = [
 		color: "#E4405F",
 	},
 	{
-		name: "Twitter",
-		href: "https://twitter.com/your-username",
-		icon: FaTwitter,
+		name: "X (Twitter)",
+		href: "https://x.com/prakrit08",
+		icon: FaX,
 		color: "#1D9BF0",
 	},
 	{
 		name: "Telegram",
-		href: "https://t.me/your-username",
+		href: "https://t.me/prakrit08",
 		icon: FaTelegramPlane,
 		color: "#26A5E4",
 	},
