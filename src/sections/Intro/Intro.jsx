@@ -10,7 +10,7 @@ const shine =
 	"pointer-events-none absolute inset-0 -translate-x-full bg-linear-to-r from-transparent via-white/40 to-transparent transition-transform duration-700 group-hover:translate-x-full";
 
 const badge =
-	"absolute z-10 rounded-full border border-accent-border/60 bg-surface-card px-4 py-2 font-mono text-xs font-bold shadow-[0_0_20px_-4px_var(--color-accent)] transition-transform duration-300 hover:scale-115";
+	"absolute z-5 rounded-full border border-accent-border/60 bg-surface-card px-4 py-2 font-mono text-xs font-bold shadow-[0_0_20px_-4px_var(--color-accent)] transition-transform duration-300 hover:scale-115";
 
 const Intro = () => {
 	return (
